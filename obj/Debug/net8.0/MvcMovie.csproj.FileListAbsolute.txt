@@ -564,3 +564,4 @@ C:\Users\Usuario1\Downloads\prueba de proyectos\MvcMovie\obj\Debug\net8.0\refint
 C:\Users\Usuario1\Downloads\prueba de proyectos\MvcMovie\obj\Debug\net8.0\MvcMovie.pdb
 C:\Users\Usuario1\Downloads\prueba de proyectos\MvcMovie\obj\Debug\net8.0\MvcMovie.genruntimeconfig.cache
 C:\Users\Usuario1\Downloads\prueba de proyectos\MvcMovie\obj\Debug\net8.0\ref\MvcMovie.dll
+C:\Users\Usuario1\Downloads\prueba de proyectos\MvcMovie\obj\Debug\net8.0\MvcMovie.sourcelink.json
